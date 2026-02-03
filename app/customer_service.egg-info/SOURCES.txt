@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+app/customer_service.egg-info/PKG-INFO
+app/customer_service.egg-info/SOURCES.txt
+app/customer_service.egg-info/dependency_links.txt
+app/customer_service.egg-info/requires.txt
+app/customer_service.egg-info/top_level.txt
+tests/test_main.py
